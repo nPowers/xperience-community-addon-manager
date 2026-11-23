@@ -45,7 +45,6 @@ Done when every MCP server in the target file exists in the root file, the Manag
 
 ## 5. Update lock files
 
-- With `-Libraries`, in each `src/*/Client` folder: `npm install --no-audit --no-fund`
 - `dotnet tool restore`
 - `dotnet restore --force-evaluate`, then `dotnet restore --locked-mode`
 
@@ -71,9 +70,8 @@ Review `git status --short examples/DancingGoat/App_Data/CIRepository`: changes 
 
 1. `dotnet test --configuration Release --no-build`
 2. `dotnet format --no-restore --verify-no-changes`
-3. In each `src/*/Client`: `npm run typecheck`, `npm run lint`, and `npm run format:check`
 
-Done when all three pass.
+Done when both pass.
 
 ## 9. Update docs
 

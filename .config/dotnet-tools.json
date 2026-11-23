@@ -2,12 +2,6 @@
   "version": 1,
   "isRoot": true,
   "tools": {
-    "azuresigntool": {
-      "version": "8.0.0",
-      "commands": [
-        "azuresigntool"
-      ]
-    },
     "kentico.xperience.dbmanager": {
       "version": "31.10.3",
       "commands": [

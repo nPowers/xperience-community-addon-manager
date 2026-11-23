@@ -2,6 +2,15 @@
   "template": "Kentico/repo-template-xperience",
   "version": null,
   "commit": null,
-  "setup": null,
+  "setup": {
+    "family": "Community",
+    "name": "AddonManager",
+    "displayName": "Add-on Manager",
+    "example": false,
+    "noAdmin": true,
+    "gitHubOrg": "nPowers",
+    "repoSlug": "xperience-community-addon-manager",
+    "author": "Neil Powers"
+  },
   "skipped": []
 }

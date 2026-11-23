@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/examples/">
+    <Project Path="examples/AppHost/AppHost.csproj" />
+    <Project Path="examples/DancingGoat/DancingGoat.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/XperienceCommunity.AddonManager/XperienceCommunity.AddonManager.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/XperienceCommunity.AddonManager.Tests/XperienceCommunity.AddonManager.Tests.csproj" />
+  </Folder>
+</Solution>

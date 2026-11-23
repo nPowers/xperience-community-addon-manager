@@ -25,7 +25,7 @@ Ask the user for the path to their Xperience license file, or check `XPERIENCE_L
 ## 3. Install dependencies and build
 
 1. `dotnet tool restore` and `dotnet restore`
-2. `npm ci` in each `src/*/Client` folder and in `tests/e2e`
+2. `npm ci` in `tests/e2e`
 3. `npm run install:browsers` in `tests/e2e`
 4. `dotnet build`
 
@@ -66,5 +66,4 @@ Tell the user:
 - the site URL (`applicationUrl` in `examples/DancingGoat/Properties/launchSettings.json`) and the administration at `<url>/admin`, user `administrator`, password `Pass@12345` (the repository's password, from the CI repository)
 - whether the license was installed
 - Continuous Integration is on: changes to objects and content in the administration are written to `examples/DancingGoat/App_Data/CIRepository`; commit the ones that belong with the code change, revert the rest with `git restore` followed by `--kxp-ci-restore`
-- how to work on the admin client: `aspire run`, or `npm start` in `src/*/Client` (Proxy mode) alongside `dotnet run --project examples/DancingGoat`
 - how to run e2e tests: `tests/e2e/README.md`

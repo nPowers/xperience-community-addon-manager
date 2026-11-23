@@ -26,12 +26,8 @@
     "editor.defaultFormatter": "ms-dotnettools.csharp"
   },
 
-  // template:azure:start
-  "files.associations": {
-    ".azuredevops/**/*.yml": "azure-pipelines"
-  },
-  // template:azure:end
 
-  "dotnet.defaultSolution": "Kentico.Xperience.RepoTemplate.slnx",
-  "dotnet.solution.autoOpen": "Kentico.Xperience.RepoTemplate.slnx"
+  "dotnet.defaultSolution": "XperienceCommunity.AddonManager.slnx",
+  "dotnet.solution.autoOpen": "XperienceCommunity.AddonManager.slnx",
+  "iis.configDir": ""
 }
