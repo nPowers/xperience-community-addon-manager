@@ -84,7 +84,7 @@ public sealed class ProcessAgentLauncherTests : IDisposable
         return (launcher, starter, log, repo, claudePath, codePath);
     }
 
-    [Fact]
+    [WindowsFact]
     public async Task Claude_launch_writes_the_instructions_file_and_opens_a_console_in_the_repository()
     {
         var (launcher, starter, log, repo, claudePath, _) = Build();
@@ -114,7 +114,7 @@ public sealed class ProcessAgentLauncherTests : IDisposable
         Assert.Contains("Acme.Widgets", evt.EventDescription);
     }
 
-    [Fact]
+    [WindowsFact]
     public async Task VsCode_launch_opens_the_repository_and_the_instructions_file()
     {
         var (launcher, starter, _, repo, _, codePath) = Build();
@@ -128,7 +128,7 @@ public sealed class ProcessAgentLauncherTests : IDisposable
         Assert.Contains(outcome.InstructionsFilePath!, start.ArgumentList);
     }
 
-    [Fact]
+    [WindowsFact]
     public async Task Explicit_repository_root_overrides_the_content_root()
     {
         string customRepo = Path.Combine(root, "elsewhere");
@@ -165,7 +165,19 @@ public sealed class ProcessAgentLauncherTests : IDisposable
         Assert.Empty(starter.Started);
     }
 
-    [Fact]
+    [NonWindowsFact]
+    public async Task Launch_is_refused_off_windows_without_starting_anything()
+    {
+        var (launcher, starter, _, _, _, _) = Build();
+
+        var outcome = await launcher.LaunchAsync(AgentCli.ClaudeCode, new[] { Row("Acme.Widgets", "1.0.0", "2.0.0") }, "administrator", CancellationToken.None);
+
+        Assert.False(outcome.Started);
+        Assert.Contains("only supported on Windows", outcome.Message);
+        Assert.Empty(starter.Started);
+    }
+
+    [WindowsFact]
     public async Task Process_start_failure_is_reported_and_logged()
     {
         var (launcher, starter, log, _, _, _) = Build();
