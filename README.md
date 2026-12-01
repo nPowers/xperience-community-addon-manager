@@ -10,6 +10,8 @@ installed in your application (not the Kentico platform packages), checks NuGet 
 release information, and, for a dedicated role on a developer machine, hands a selected update to an AI coding
 agent (Claude Code) or opens the repository in VS Code with ready-made instructions.
 
+![Add-on manager listing installed add-ons with their NuGet update status](images/Add-OnManager.png)
+
 The list is computed from the application's own `.deps.json`, so the versions shown are the exact NuGet versions
 the app was built with. Assembly versions are ignored, because some packages never bump them. Xperience's own
 Modules application has no version column, which is the gap this application fills.
