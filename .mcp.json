@@ -7,19 +7,11 @@
     "xperience-management-mcp": {
       "type": "stdio",
       "command": "npx",
-      "args": [
-        "-y",
-        "@kentico/management-api-mcp@31.10.3"
-      ],
+      "args": ["-y", "@kentico/management-api-mcp@31.10.3"],
       "env": {
         "MANAGEMENT_API_URL": "http://localhost:51572/kentico-api/management",
         "MANAGEMENT_API_SECRET": "mcp_secret_9B3F8A1E-BBA6-4E41-A920-514DFF8A8F1E"
       }
-    },
-    "aspire": {
-      "type": "stdio",
-      "command": "aspire",
-      "args": ["agent", "mcp"]
     }
   }
 }
